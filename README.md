@@ -19,6 +19,8 @@ Each project includes fictional inputs and automated tests. The invoice and API 
 
 ## Working together
 
+You can hire me on Fiverr for [Excel and CSV cleanup](https://www.fiverr.com/dtolen1996/clean-and-organize-your-excel-or-csv-file), [Python bug fixes with a regression test](https://www.fiverr.com/dtolen1996/fix-one-reproducible-python-bug-and-add-a-regression-test) and [weekly report automation](https://www.fiverr.com/dtolen1996/automate-a-repetitive-excel-or-csv-report-with-python).
+
 For a bug fix, a small example of the problem and the expected result are a good starting point. For automation, a sample input and the output you need help define the work.
 
 I use AI-assisted development, including Codex. Please keep credentials and customer records out of public issues.
