@@ -2,6 +2,11 @@
 
 I build small tools for repetitive work. I’m open to freelance projects involving CSV processing, API integrations, bug fixes and regression tests.
 
+## Merged open-source contributions
+
+- [Memora Checks · Python and LangChain](https://github.com/danielfullsite/memora-checks/pull/172) — Fixed a bug that split a document path into letters and reported a missed match. Added regression tests for single paths and collections.
+- [Video Sense · Python and NumPy](https://github.com/clean09/video-sense/pull/109) — Added 15 motion and loudness cases using synthetic inputs. The tests passed on Linux, Windows and macOS.
+
 ## Three projects you can try offline
 
 | Project | What it does | Try it in the project folder |
